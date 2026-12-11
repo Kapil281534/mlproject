@@ -18,6 +18,7 @@ list_of_files=[
     f"src/{project_name}/pipeline/training_pipeline.py",
     f"src/{project_name}/pipeline/prediction_pipeline.py",
     f"src/{project_name}/logger.py",
+    f"src/{project_name}/exceptions.py",
     f"src/{project_name}/utils.py","app.py",
     "Dockerfile",
     "requirements.txt",
